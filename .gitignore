@@ -1,0 +1,31 @@
+# Python
+venv/
+testenv/
+__pycache__/
+*.pyc
+
+# Models
+*.h5
+*.tflite
+
+# Node
+node_modules/
+dist/
+
+# Generated files
+*.pdf
+reports/
+
+# Data / optional
+dataset/
+clients/
+
+
+# DATASET (VERY IMPORTANT)
+STROKE/Preprocessing/inputs/
+STROKE/Preprocessing/processed/
+STROKE/TestImages/
+
+# Images
+*.jpg
+*.png
